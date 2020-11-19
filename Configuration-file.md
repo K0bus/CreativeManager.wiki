@@ -1,3 +1,9 @@
+## Default configuration file
+
+Default configuration file can find here : https://github.com/K0bus/CreativeManager/blob/master/src/main/resources/config.yml
+
+## Configuration node details
+
 `tag (String)`
 > What tag be showed for player in In-Game tchat
 
