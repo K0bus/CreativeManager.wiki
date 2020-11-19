@@ -1,3 +1,10 @@
+## Fully customizable permissions
+
+CreativeManager permit you to control what group can bypass protection.
+All protection added in this plugins have his own permissions node.
+
+## Permissions list
+
 `creativemanager.container`
 > Allow player to use Container
 
