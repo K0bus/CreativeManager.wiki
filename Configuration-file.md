@@ -52,6 +52,9 @@
 
 `creative-lore`
 > Edit lore added in creative item 
+
 > {ITEM} replaced by Material Spigot ID (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+
 > {PLAYER} replaced by player displayname
+
 > {UUID} replaced by player UUID
