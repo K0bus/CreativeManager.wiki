@@ -20,5 +20,5 @@
 
 ### What permissions permit to do ?
 
-You can flluy customize your permissions group with this plugin.
-Each protection have his own permission line
+You can fully customize your permissions group with this plugin.
+Each protection have his own permission node
