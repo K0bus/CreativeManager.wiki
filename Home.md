@@ -1,1 +1,1 @@
-[Wiki moved here](https://k0bus.fr:3443/en/creativemanager)
+[Wiki moved here](https://wiki.k0bus.fr/)
